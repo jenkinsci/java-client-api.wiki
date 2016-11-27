@@ -18,9 +18,9 @@ Triggering a build and wait until the build has finished.
             job = js.getJob("maven-test");
             queueItem = js.getQueueItem(queueRef);
         }
-        System.out.println("Hello World.");
+        System.out.println("ended waiting.");
 
-        System.out.println(" cancelled:" + queueItem.isCancelled());
+        System.out.println("cancelled:" + queueItem.isCancelled());
 
         if (queueItem.isCancelled()) {
             System.out.println("Job has been canceled.");
