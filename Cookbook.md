@@ -51,7 +51,7 @@ BuildWithDetails result = jth.triggerJobAndWaitUntilFinished("theJobYouWouldLike
 if (result.getResult().equals(BuildResult.CANCELLED)) {
  // Job execution has been cancelled.
 }
-// go furthe with the result
+// go further 
 ```
 
 You would like to update the displayName and/or the description of a build.
