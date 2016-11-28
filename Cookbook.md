@@ -1,6 +1,3 @@
-Cookbook
-========
-
 Triggering a build and wait until the build has finished.
 
 ```java
