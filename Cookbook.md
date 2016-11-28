@@ -41,3 +41,27 @@ Triggering a build and wait until the build has finished.
         System.out.println(" Result: " + lastBuild.details().getResult());
 
 ```
+
+You would like to update the displayName and/or the description of a build.
+
+First we have an example to update the description:
+
+```java
+JenkinsServer js = new JenkinsServer(URI.create("http://localhost:10090/buildserver"), "admin", "admin");
+
+JobWithDetails job = js.getJob("maven-test");
+job.getLastBuild().details().updateDescription("This is the new description.");
+```
+
+You can also update the displayName. This can simply be achieved by using the appropriate
+method.
+
+```java
+JenkinsServer js = new JenkinsServer(URI.create("http://localhost:10090/buildserver"), "admin", "admin");
+
+JobWithDetails job = js.getJob("maven-test");
+
+Build buildByNumber = job.getBuildByNumber(11);
+buildByNumber.details().updateDisplayName("This is DN for #11", true);
+```
+
